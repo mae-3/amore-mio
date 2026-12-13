@@ -1218,3 +1218,26 @@ details p {
     .reveal { opacity: 1; transform: none; transition: none; }
     .scroll-hint { animation: none; }
 }
+
+/* --- Foto-Upload (ab dem Hochzeitstag) --- */
+.foto-hinweis {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 30px 0 14px;
+}
+#state-danach .foto-hinweis { margin-top: 0; }
+.btn-zweit {
+    display: inline-block;
+    padding: 13px 40px;
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--gold-dark) !important;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.8rem;
+    font-family: var(--sans);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+.btn-zweit:hover { background: var(--gold); color: #fff !important; }
